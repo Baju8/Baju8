@@ -43,7 +43,7 @@ Developer Baju.close();
 
 </div>
 
-## 🔧 Software making me productive everyday
+## 🔧 Some good stuff
 
 <div align="center">
     
