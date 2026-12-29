@@ -30,7 +30,7 @@ public:
 Developer Baju.close();
 ```
 
-## 🔧💻 Tech Stack
+## 💻 Tech Stack
 
 <div align="center">
 
@@ -41,7 +41,7 @@ Developer Baju.close();
 
 </div>
 
-## 🔧 Some good stuff
+##  Some good stuff
 
 <div align="center">
     
